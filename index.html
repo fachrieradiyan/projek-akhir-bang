@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pahri</title>
+    <link rel="icon" type="image/png" href="/img/alya.png" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Bubblegum+Sans&family=Instrument+Serif:ital@0;1&family=Italianno&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Bubblegum+Sans&family=Instrument+Serif:ital@0;1&family=Italianno&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Licorice&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- My Style -->
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="logo">
+        <a href="#">Fachrie <span>Portofolio</span></a>
+      </div>
+
+      <div class="navbaricon">
+        <input type="text" placeholder="Search" />
+        <i data-feather="search"></i>
+      </div>
+
+      <div class="navbaritem">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#skill">My Skill</a>
+        <a href="#project">My Project</a>
+        <a>|</a>
+        <a href="https://www.instagram.com/fachrie.porto?igsh=b3A1d3pzbTdnMGJm"
+          ><i data-feather="instagram"></i
+        ></a>
+        <a href="https://github.com/fachrieradiyan"
+          ><i data-feather="github"></i>
+        </a>
+      </div>
+    </nav>
+    <div id="home">
+      <div class="pembukaan"></div>
+    </div>
+
+    <h1>About Me</h1>
+    <section id="about">
+      <div class="about-container">
+        <img src="img/image.png" alt="" class="Foto" />
+        <div class="about-text">
+          <h3></h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur,
+            vitae!
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Reprehenderit, in..
+          </p>
+          <div class="cv-download">
+            <a href="img/image.png" download>download cv</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skill">
+      <h1>My Skills</h1>
+      <div class="skills-container">
+        <div class="skills-row">
+          <img src="img/html-5.png" alt="html-5" />
+          <img src="img/css-3.png" alt="CSS3" />
+          <img src="img/python.png" alt="Python" />
+          <img src="img/javasc.png" alt="javasc" />
+          <img src="img/php.png" alt="php" />
+        </div>
+        <div class="skills-row">
+          <img src="img/figma.png" alt="Figma" />
+          <img src="img/illustrator.png" alt="Adobe Illustrator" />
+          <img src="img/typescript.png" alt="TypeScript" />
+          <img src="img/c-.png" alt="c" />
+          <img src="img/java (1).png" alt="java" />
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h1>My Project</h1>
+      <div class="project-container">
+        <h3>Project 1</h3>
+        <img src="img/asset.png" alt="asset" class="project-images"/>
+        <div class="download-project">
+          <a href="img/asset.png" download>See Project</a>
+        </div>
+      </div>
+    </section>
+
+    <form action="https://formspree.io/f/mvgjgjbb" method="POST">
+      <label>
+        Your name:
+        <input type="text" name="name" />
+      </label>
+      <label>
+        Your email:
+        <input type="email" name="email" />
+      </label>
+      <label>
+        Your message:
+        <textarea name="message"></textarea>
+      </label>
+      <input type="hidden" name="_format" value="plain" />
+      <button type="submit">Send</button>
+    </form>
+    <footer class="social-footer">
+      <div class="footer-content">
+        <p class="footer-heading">My Social Media</p>
+
+        <div class="social-icons">
+          <a href="https://github.com/fachrieradiyan" title="GitHub"
+            ><i data-feather="github"></i
+          ></a>
+          <a
+            href="https://www.instagram.com/fachrie.porto?igsh=b3A1d3pzbTdnMGJm"
+            title="Instagram"
+            ><i data-feather="instagram"></i
+          ></a>
+        </div>
+
+        <hr class="footer-divider" />
+
+        <p class="footer-copyright">&copy; pahri 2025</p>
+      </div>
+    </footer>
+    <script>
+      feather.replace();
+    </script>
+  </body>
+</html>
